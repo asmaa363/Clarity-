@@ -1,0 +1,170 @@
+/* Mobile */
+@media (max-width: 991.98px) {
+    .nav-buttons{
+        width:100%;
+    }
+    .nav-buttons .btn{
+        width:100%;
+        padding:12px;
+    }
+}
+
+/* Desktop */
+@media (min-width: 992px){
+    .nav-buttons{
+        width:auto;
+    }
+    .nav-buttons .btn{
+        width:auto;
+    }
+
+}
+/*  MOBILE */
+
+@media (max-width:991.98px){
+    .dropdown-menu{
+        max-width:100%;
+        left:0;
+        transform:none;
+        border:none;
+        box-shadow:none;
+        border-radius:0;
+        padding:20px;
+    }
+
+    .mega-menu{
+        flex-direction:column;
+        margin:0 !important;
+        padding:0 !important;
+        gap:25px;
+    }
+
+    .mega-menu li{
+        width:100%;
+        list-style:none;
+    }
+
+    .dropdown-item{
+        white-space:normal;
+    }
+
+    .needhelp{
+        margin-top:15px;
+    }
+
+}
+
+@media (max-width:991.98px){
+
+    .navbar-collapse{
+        max-height: calc(100vh - 80px);
+        overflow-y: auto;
+    }
+
+}
+/* Accordion responsive */
+@media(max-width:992px){
+    .accordion-button{
+        font-size:18px;
+        padding:24px;
+    }
+
+    .icon{
+        width:46px;
+        height:46px;
+        min-width:46px;
+    }
+
+}
+
+@media(max-width:576px){
+    .accordion-button{
+        font-size:16px;
+        padding:18px;
+    }
+
+    .accordion-body{
+        padding:0 18px 20px;
+        font-size:15px;
+    }
+
+    .icon{
+        width:40px;
+        height:40px;
+        min-width:40px;
+    }
+
+}
+/* contact section responsive */
+@media(max-width:991px){
+
+.info-side{
+    padding:40px !important;
+}
+
+.contact-title{
+    font-size:28px;
+}
+
+}
+@media(max-width:767px){
+
+.contact-section{
+    padding:60px 0;
+}
+
+.contact-title{
+    font-size:24px;
+}
+
+.contact-wrapper{
+    border-radius:20px;
+}
+
+.submit-btn{
+    font-size:16px;
+}
+
+}
+/*  last section Responsive */
+
+@media(max-width:991px){
+.footer-brand{
+    justify-content:center;
+}
+
+.footer-text{
+    margin:auto;
+    text-align:center;
+}
+
+.text-lg-end{
+    text-align:center !important;
+}
+
+.social-icon{
+    margin:5px;
+}
+
+}
+@media(max-width:576px){
+.footer-brand h2{
+    font-size:32px;
+}
+.logo-box{
+    width:52px;
+    height:52px;
+}
+.footer-text{
+    font-size:17px;
+}
+.footer-copy{
+    font-size:15px;
+}
+.social-icon{
+    width:48px;
+    height:48px;
+    font-size:18px;
+}
+}
+
